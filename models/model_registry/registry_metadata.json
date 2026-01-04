@@ -1,0 +1,274 @@
+{
+  "models": [
+    {
+      "version": "medical_anomaly_detector_v20260104_223759",
+      "model_name": "medical_anomaly_detector",
+      "timestamp": "20260104_223759",
+      "model_path": "models\\model_registry\\medical_anomaly_detector_v20260104_223759.joblib",
+      "metrics": {
+        "accuracy": 0.9445005045408678,
+        "precision": 0.9797979797979798,
+        "recall": 0.6466666666666666,
+        "f1_score": 0.7791164658634538,
+        "confusion_matrix": {
+          "true_negative": 839,
+          "false_positive": 2,
+          "false_negative": 53,
+          "true_positive": 97
+        },
+        "classification_report": {
+          "0": {
+            "precision": 0.9405829596412556,
+            "recall": 0.9976218787158145,
+            "f1-score": 0.9682631275245239,
+            "support": 841.0
+          },
+          "1": {
+            "precision": 0.9797979797979798,
+            "recall": 0.6466666666666666,
+            "f1-score": 0.7791164658634538,
+            "support": 150.0
+          },
+          "accuracy": 0.9445005045408678,
+          "macro avg": {
+            "precision": 0.9601904697196177,
+            "recall": 0.8221442726912406,
+            "f1-score": 0.8736897966939889,
+            "support": 991.0
+          },
+          "weighted avg": {
+            "precision": 0.9465186337315772,
+            "recall": 0.9445005045408678,
+            "f1-score": 0.9396334612791551,
+            "support": 991.0
+          }
+        }
+      },
+      "params": {
+        "algorithm": "IsolationForest",
+        "isolation_forest": {
+          "n_estimators": 100,
+          "max_samples": "auto",
+          "contamination": 0.1,
+          "max_features": 1.0,
+          "bootstrap": false,
+          "n_jobs": -1,
+          "random_state": 42
+        },
+        "random_forest": {
+          "n_estimators": 100,
+          "max_depth": 10,
+          "min_samples_split": 2,
+          "min_samples_leaf": 1,
+          "class_weight": "balanced",
+          "random_state": 42,
+          "n_jobs": -1
+        },
+        "xgboost": {
+          "n_estimators": 100,
+          "max_depth": 6,
+          "learning_rate": 0.1,
+          "subsample": 0.8,
+          "colsample_bytree": 0.8,
+          "scale_pos_weight": 1,
+          "random_state": 42
+        }
+      },
+      "is_active": false
+    },
+    {
+      "version": "medical_anomaly_detector_v20260104_224004",
+      "model_name": "medical_anomaly_detector",
+      "timestamp": "20260104_224004",
+      "model_path": "models\\model_registry\\medical_anomaly_detector_v20260104_224004.joblib",
+      "metrics": {
+        "accuracy": 0.9445005045408678,
+        "precision": 0.9797979797979798,
+        "recall": 0.6466666666666666,
+        "f1_score": 0.7791164658634538,
+        "confusion_matrix": {
+          "true_negative": 839,
+          "false_positive": 2,
+          "false_negative": 53,
+          "true_positive": 97
+        },
+        "classification_report": {
+          "0": {
+            "precision": 0.9405829596412556,
+            "recall": 0.9976218787158145,
+            "f1-score": 0.9682631275245239,
+            "support": 841.0
+          },
+          "1": {
+            "precision": 0.9797979797979798,
+            "recall": 0.6466666666666666,
+            "f1-score": 0.7791164658634538,
+            "support": 150.0
+          },
+          "accuracy": 0.9445005045408678,
+          "macro avg": {
+            "precision": 0.9601904697196177,
+            "recall": 0.8221442726912406,
+            "f1-score": 0.8736897966939889,
+            "support": 991.0
+          },
+          "weighted avg": {
+            "precision": 0.9465186337315772,
+            "recall": 0.9445005045408678,
+            "f1-score": 0.9396334612791551,
+            "support": 991.0
+          }
+        }
+      },
+      "params": {
+        "algorithm": "IsolationForest",
+        "isolation_forest": {
+          "n_estimators": 100,
+          "max_samples": "auto",
+          "contamination": 0.1,
+          "max_features": 1.0,
+          "bootstrap": false,
+          "n_jobs": -1,
+          "random_state": 42
+        },
+        "random_forest": {
+          "n_estimators": 100,
+          "max_depth": 10,
+          "min_samples_split": 2,
+          "min_samples_leaf": 1,
+          "class_weight": "balanced",
+          "random_state": 42,
+          "n_jobs": -1
+        },
+        "xgboost": {
+          "n_estimators": 100,
+          "max_depth": 6,
+          "learning_rate": 0.1,
+          "subsample": 0.8,
+          "colsample_bytree": 0.8,
+          "scale_pos_weight": 1,
+          "random_state": 42
+        }
+      },
+      "is_active": false
+    },
+    {
+      "version": "medical_anomaly_detector_v20260104_230244",
+      "model_name": "medical_anomaly_detector",
+      "timestamp": "20260104_230244",
+      "model_path": "models\\model_registry\\medical_anomaly_detector_v20260104_230244.joblib",
+      "metrics": {
+        "accuracy": 0.9445005045408678,
+        "precision": 0.9797979797979798,
+        "recall": 0.6466666666666666,
+        "f1_score": 0.7791164658634538,
+        "confusion_matrix": {
+          "true_negative": 839,
+          "false_positive": 2,
+          "false_negative": 53,
+          "true_positive": 97
+        },
+        "classification_report": {
+          "0": {
+            "precision": 0.9405829596412556,
+            "recall": 0.9976218787158145,
+            "f1-score": 0.9682631275245239,
+            "support": 841.0
+          },
+          "1": {
+            "precision": 0.9797979797979798,
+            "recall": 0.6466666666666666,
+            "f1-score": 0.7791164658634538,
+            "support": 150.0
+          },
+          "accuracy": 0.9445005045408678,
+          "macro avg": {
+            "precision": 0.9601904697196177,
+            "recall": 0.8221442726912406,
+            "f1-score": 0.8736897966939889,
+            "support": 991.0
+          },
+          "weighted avg": {
+            "precision": 0.9465186337315772,
+            "recall": 0.9445005045408678,
+            "f1-score": 0.9396334612791551,
+            "support": 991.0
+          }
+        }
+      },
+      "params": {
+        "algorithm": "IsolationForest",
+        "isolation_forest": {
+          "n_estimators": 100,
+          "max_samples": "auto",
+          "contamination": 0.1,
+          "max_features": 1.0,
+          "bootstrap": false,
+          "n_jobs": -1,
+          "random_state": 42
+        },
+        "random_forest": {
+          "n_estimators": 100,
+          "max_depth": 10,
+          "min_samples_split": 2,
+          "min_samples_leaf": 1,
+          "class_weight": "balanced",
+          "random_state": 42,
+          "n_jobs": -1
+        },
+        "xgboost": {
+          "n_estimators": 100,
+          "max_depth": 6,
+          "learning_rate": 0.1,
+          "subsample": 0.8,
+          "colsample_bytree": 0.8,
+          "scale_pos_weight": 1,
+          "random_state": 42
+        }
+      },
+      "is_active": false
+    },
+    {
+      "version": "medical_anomaly_detector_v20260104_230255",
+      "model_name": "medical_anomaly_detector",
+      "timestamp": "20260104_230255",
+      "model_path": "models\\model_registry\\medical_anomaly_detector_v20260104_230255.joblib",
+      "metrics": {
+        "algorithm": "IsolationForest",
+        "n_samples": 569,
+        "n_features": 310
+      },
+      "params": {
+        "algorithm": "IsolationForest",
+        "isolation_forest": {
+          "n_estimators": 100,
+          "max_samples": "auto",
+          "contamination": 0.1,
+          "max_features": 1.0,
+          "bootstrap": false,
+          "n_jobs": -1,
+          "random_state": 42
+        },
+        "random_forest": {
+          "n_estimators": 100,
+          "max_depth": 10,
+          "min_samples_split": 2,
+          "min_samples_leaf": 1,
+          "class_weight": "balanced",
+          "random_state": 42,
+          "n_jobs": -1
+        },
+        "xgboost": {
+          "n_estimators": 100,
+          "max_depth": 6,
+          "learning_rate": 0.1,
+          "subsample": 0.8,
+          "colsample_bytree": 0.8,
+          "scale_pos_weight": 1,
+          "random_state": 42
+        }
+      },
+      "is_active": true
+    }
+  ]
+}

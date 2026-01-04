@@ -1,0 +1,115 @@
+{
+  "total_records": 1569,
+  "total_features": 27,
+  "checks": {
+    "missing_values": {
+      "total": 10414,
+      "by_column": {
+        "report_date": {
+          "count": 569,
+          "percentage": 36.27
+        },
+        "cholesterol_total": {
+          "count": 569,
+          "percentage": 36.27
+        },
+        "cholesterol_ldl": {
+          "count": 569,
+          "percentage": 36.27
+        },
+        "cholesterol_hdl": {
+          "count": 569,
+          "percentage": 36.27
+        },
+        "rbc_count": {
+          "count": 569,
+          "percentage": 36.27
+        },
+        "is_abnormal": {
+          "count": 569,
+          "percentage": 36.27
+        },
+        "timestamp": {
+          "count": 1000,
+          "percentage": 63.73
+        },
+        "cholesterol": {
+          "count": 1000,
+          "percentage": 63.73
+        },
+        "heart_rate": {
+          "count": 1000,
+          "percentage": 63.73
+        },
+        "bmi": {
+          "count": 1000,
+          "percentage": 63.73
+        },
+        "albumin": {
+          "count": 1000,
+          "percentage": 63.73
+        },
+        "hdl_cholesterol": {
+          "count": 1000,
+          "percentage": 63.73
+        },
+        "is_anomaly": {
+          "count": 1000,
+          "percentage": 63.73
+        }
+      }
+    },
+    "duplicates": {
+      "count": 0,
+      "percentage": 0.0
+    },
+    "data_types": {
+      "patient_id": "object",
+      "report_date": "object",
+      "age": "int64",
+      "gender": "object",
+      "report_type": "object",
+      "hemoglobin": "float64",
+      "glucose": "float64",
+      "cholesterol_total": "float64",
+      "cholesterol_ldl": "float64",
+      "cholesterol_hdl": "float64",
+      "triglycerides": "float64",
+      "wbc_count": "float64",
+      "rbc_count": "float64",
+      "platelet_count": "float64",
+      "systolic_bp": "float64",
+      "diastolic_bp": "float64",
+      "creatinine": "float64",
+      "alt": "float64",
+      "ast": "float64",
+      "is_abnormal": "float64",
+      "timestamp": "object",
+      "cholesterol": "float64",
+      "heart_rate": "float64",
+      "bmi": "float64",
+      "albumin": "float64",
+      "hdl_cholesterol": "float64",
+      "is_anomaly": "float64"
+    },
+    "constant_columns": [],
+    "high_cardinality_columns": [
+      "hemoglobin",
+      "glucose",
+      "triglycerides",
+      "wbc_count",
+      "platelet_count",
+      "systolic_bp",
+      "diastolic_bp",
+      "creatinine",
+      "alt",
+      "ast"
+    ]
+  },
+  "summary": {
+    "has_issues": true,
+    "issues": [
+      "Missing values: 10414"
+    ]
+  }
+}

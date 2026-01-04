@@ -1,0 +1,62 @@
+{
+  "summary": {
+    "total_datasets": 2,
+    "successful": 0,
+    "failed": 2,
+    "timestamp": "2026-01-04T23:02:32.992913"
+  },
+  "results": [
+    {
+      "dataset_name": "Synthetic Medical Data",
+      "dataset_path": "data/raw/training_data.csv",
+      "timestamp": "2026-01-04T23:02:32.843816",
+      "stages": {
+        "ingestion": {
+          "status": "success",
+          "records": 1000,
+          "features": 20
+        },
+        "validation": {
+          "status": "success",
+          "passed": 991,
+          "total": 1000,
+          "pass_rate": 99.1
+        },
+        "feature_prep": {
+          "status": "success",
+          "samples": 991,
+          "features": 19
+        }
+      },
+      "status": "failed",
+      "error": "Cannot convert [['P000521' 'P000737' 'P000740' ... 'P000860' 'P000435' 'P000102']\n ['2025-01-28 22:35:46' '2025-12-15 22:35:46' '2025-11-25 22:35:46' ...\n  '2025-02-23 22:35:46' '2025-12-21 22:35:46' '2025-01-16 22:35:46']\n ['Male' 'Male' 'Male' ... 'Male' 'Female' 'Male']\n ['Follow-up' 'Pre-surgery' 'Follow-up' ... 'Routine' 'Follow-up'\n  'Follow-up']] to numeric",
+      "completion_time": "2026-01-04T23:02:32.932059"
+    },
+    {
+      "dataset_name": "Real Breast Cancer Data",
+      "dataset_path": "data/raw/real_breast_cancer.csv",
+      "timestamp": "2026-01-04T23:02:32.932714",
+      "stages": {
+        "ingestion": {
+          "status": "success",
+          "records": 569,
+          "features": 21
+        },
+        "validation": {
+          "status": "success",
+          "passed": 569,
+          "total": 569,
+          "pass_rate": 100.0
+        },
+        "feature_prep": {
+          "status": "success",
+          "samples": 569,
+          "features": 310
+        }
+      },
+      "status": "failed",
+      "error": "Cannot convert [['P000000' 'P000001' 'P000002' ... 'P000566' 'P000567' 'P000568']\n ['2025-12-12 22:58:38.685031' '2025-03-09 22:58:38.685031'\n  '2025-04-15 22:58:38.685031' ... '2025-07-14 22:58:38.685031'\n  '2025-07-25 22:58:38.685031' '2025-11-30 22:58:38.685031']\n ['Female' 'Female' 'Female' ... 'Male' 'Female' 'Female']\n ['Emergency' 'Emergency' 'Follow-up' ... 'Follow-up' 'Emergency'\n  'Pre-surgery']] to numeric",
+      "completion_time": "2026-01-04T23:02:32.991678"
+    }
+  ]
+}

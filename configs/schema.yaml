@@ -1,0 +1,146 @@
+# Medical Report Data Schema
+# Defines expected features, types, and valid ranges
+
+features:
+  numerical:
+    - name: hemoglobin
+      type: float
+      unit: g/dL
+      min: 0
+      max: 25
+      normal_range:
+        male: [13.5, 17.5]
+        female: [12.0, 15.5]
+    
+    - name: glucose
+      type: float
+      unit: mg/dL
+      min: 0
+      max: 600
+      normal_range:
+        fasting: [70, 100]
+        random: [70, 140]
+    
+    - name: cholesterol_total
+      type: float
+      unit: mg/dL
+      min: 0
+      max: 500
+      normal_range: [0, 200]
+    
+    - name: cholesterol_ldl
+      type: float
+      unit: mg/dL
+      min: 0
+      max: 300
+      normal_range: [0, 100]
+    
+    - name: cholesterol_hdl
+      type: float
+      unit: mg/dL
+      min: 0
+      max: 150
+      normal_range:
+        male: [40, 100]
+        female: [50, 100]
+    
+    - name: triglycerides
+      type: float
+      unit: mg/dL
+      min: 0
+      max: 1000
+      normal_range: [0, 150]
+    
+    - name: wbc_count
+      type: float
+      unit: cells/mcL
+      min: 0
+      max: 50000
+      normal_range: [4000, 11000]
+    
+    - name: rbc_count
+      type: float
+      unit: million cells/mcL
+      min: 0
+      max: 10
+      normal_range:
+        male: [4.7, 6.1]
+        female: [4.2, 5.4]
+    
+    - name: platelet_count
+      type: float
+      unit: cells/mcL
+      min: 0
+      max: 1000000
+      normal_range: [150000, 400000]
+    
+    - name: systolic_bp
+      type: float
+      unit: mmHg
+      min: 50
+      max: 250
+      normal_range: [90, 120]
+    
+    - name: diastolic_bp
+      type: float
+      unit: mmHg
+      min: 30
+      max: 180
+      normal_range: [60, 80]
+    
+    - name: creatinine
+      type: float
+      unit: mg/dL
+      min: 0
+      max: 20
+      normal_range:
+        male: [0.7, 1.3]
+        female: [0.6, 1.1]
+    
+    - name: alt
+      type: float
+      unit: U/L
+      min: 0
+      max: 5000
+      normal_range: [7, 56]
+    
+    - name: ast
+      type: float
+      unit: U/L
+      min: 0
+      max: 5000
+      normal_range: [10, 40]
+    
+    - name: age
+      type: int
+      min: 0
+      max: 120
+
+  categorical:
+    - name: gender
+      type: str
+      allowed_values: ["Male", "Female", "Other"]
+    
+    - name: report_type
+      type: str
+      allowed_values: ["Routine", "Emergency", "Follow-up", "Pre-surgery"]
+
+  metadata:
+    - name: patient_id
+      type: str
+      required: true
+    
+    - name: report_date
+      type: datetime
+      format: "%Y-%m-%d %H:%M:%S"
+      required: true
+    
+    - name: hospital_id
+      type: str
+      required: false
+
+target:
+  name: is_abnormal
+  type: int
+  values: [0, 1]
+  description: "0 = Normal, 1 = Abnormal"

@@ -1,0 +1,124 @@
+# Monitoring Thresholds for Drift Detection and Model Performance
+
+data_drift:
+  # Statistical tests for drift detection
+  statistical_test: "ks"  # ks (Kolmogorov-Smirnov), chi2, wasserstein
+  
+  # P-value threshold for statistical significance
+  p_value_threshold: 0.05
+  
+  # Percentage of features that can drift before triggering alert
+  drift_feature_threshold: 0.3  # 30% of features
+  
+  # Population Stability Index (PSI) thresholds
+  psi:
+    no_change: 0.1
+    moderate_change: 0.2
+    significant_change: 0.25
+  
+  # Check frequency
+  check_interval_hours: 24
+  
+  # Minimum samples required for drift detection
+  min_samples: 100
+
+model_performance:
+  # Minimum acceptable metrics
+  min_accuracy: 0.85
+  min_precision: 0.80
+  min_recall: 0.85
+  min_f1_score: 0.82
+  min_roc_auc: 0.88
+  
+  # Performance degradation threshold (% drop from baseline)
+  degradation_threshold: 0.10  # 10% drop
+  
+  # Prediction confidence thresholds
+  confidence:
+    high: 0.9
+    medium: 0.7
+    low: 0.5
+  
+  # Alert if low confidence predictions exceed this percentage
+  low_confidence_alert_threshold: 0.20  # 20%
+
+retraining_triggers:
+  # Automatic retraining conditions
+  auto_retrain: true
+  
+  # Trigger retraining if any condition is met
+  conditions:
+    - type: "drift_detected"
+      enabled: true
+    
+    - type: "performance_degradation"
+      enabled: true
+      metric: "f1_score"
+      threshold: 0.10
+    
+    - type: "time_based"
+      enabled: true
+      interval_days: 30
+    
+    - type: "prediction_count"
+      enabled: true
+      threshold: 10000
+  
+  # Minimum time between retraining (hours)
+  min_retraining_interval_hours: 24
+  
+  # Require manual approval for production deployment
+  require_approval: false
+
+alerts:
+  # Alert channels
+  channels:
+    email: false
+    slack: false
+    log: true
+  
+  # Alert severity levels
+  severity:
+    critical:
+      - "data_drift_critical"
+      - "model_performance_critical"
+      - "system_failure"
+    
+    warning:
+      - "data_drift_moderate"
+      - "model_performance_degraded"
+      - "low_confidence_high"
+    
+    info:
+      - "retraining_started"
+      - "retraining_completed"
+      - "new_model_deployed"
+
+audit:
+  # Audit logging requirements
+  log_all_predictions: true
+  log_input_data: true
+  log_model_version: true
+  log_confidence_scores: true
+  
+  # Retention policy (days)
+  retention_days: 365
+  
+  # Compliance requirements
+  compliance_mode: "medical"  # medical, general
+  include_explainability: true
+
+monitoring_dashboard:
+  # Refresh intervals
+  refresh_interval_seconds: 60
+  
+  # Metrics to display
+  display_metrics:
+    - prediction_count
+    - average_confidence
+    - drift_score
+    - model_accuracy
+    - response_time
+  
+  # Data retention for dashboard
+  retention_hours: 168  # 7 days

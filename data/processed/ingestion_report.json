@@ -1,0 +1,24 @@
+{
+  "timestamp": "2026-01-04T23:00:33.478890",
+  "total_sources": 2,
+  "sources": [
+    {
+      "source_name": "Synthetic Training Data",
+      "source_type": "csv",
+      "filepath": "data/raw/training_data.csv",
+      "records": 1000,
+      "features": 20,
+      "memory_usage_mb": 0.34716033935546875,
+      "timestamp": "2026-01-04T23:00:33.363850"
+    },
+    {
+      "source_name": "Real Breast Cancer Data",
+      "source_type": "csv",
+      "filepath": "data/raw/real_breast_cancer.csv",
+      "records": 569,
+      "features": 21,
+      "memory_usage_mb": 0.20630645751953125,
+      "timestamp": "2026-01-04T23:00:33.379605"
+    }
+  ]
+}

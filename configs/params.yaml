@@ -1,0 +1,78 @@
+# Model Training Parameters
+
+data:
+  train_test_split: 0.8
+  validation_split: 0.1
+  random_state: 42
+  stratify: true
+
+preprocessing:
+  handle_missing:
+    strategy: "median"  # median, mean, drop
+  scaling:
+    method: "standard"  # standard, minmax, robust
+  feature_engineering:
+    create_ratios: true
+    create_interactions: false
+
+model:
+  algorithm: "IsolationForest"  # IsolationForest, RandomForest, XGBoost
+  
+  isolation_forest:
+    n_estimators: 100
+    max_samples: "auto"
+    contamination: 0.1
+    max_features: 1.0
+    bootstrap: false
+    n_jobs: -1
+    random_state: 42
+  
+  random_forest:
+    n_estimators: 100
+    max_depth: 10
+    min_samples_split: 2
+    min_samples_leaf: 1
+    class_weight: "balanced"
+    random_state: 42
+    n_jobs: -1
+  
+  xgboost:
+    n_estimators: 100
+    max_depth: 6
+    learning_rate: 0.1
+    subsample: 0.8
+    colsample_bytree: 0.8
+    scale_pos_weight: 1
+    random_state: 42
+
+training:
+  cross_validation:
+    enabled: true
+    n_folds: 5
+  
+  hyperparameter_tuning:
+    enabled: false
+    method: "grid"  # grid, random
+    n_iter: 20
+
+evaluation:
+  metrics:
+    - accuracy
+    - precision
+    - recall
+    - f1_score
+    - roc_auc
+  
+  threshold:
+    optimization_metric: "f1_score"
+    default: 0.5
+
+model_versioning:
+  registry_path: "models/model_registry"
+  keep_n_versions: 5
+  metadata_tracking: true
+
+logging:
+  level: "INFO"
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  log_dir: "logs"
